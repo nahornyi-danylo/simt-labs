@@ -1,0 +1,19 @@
+[1834997 - Suricata-Main] 2026-12-10 11:06:52 Notice: suricata: This is Suricata version 8.0.8 RELEASE running in USER mode
+[1834997 - Suricata-Main] 2026-12-10 11:06:52 Info: cpu: CPUs/cores online: 12
+[1834997 - Suricata-Main] 2026-12-10 11:06:52 Info: suricata: Setting engine mode to IDS mode by default
+[1834997 - Suricata-Main] 2026-12-10 11:06:52 Info: exception-policy: master exception-policy set to: auto
+[1834997 - Suricata-Main] 2026-12-10 11:06:52 Info: suricata: Preparing unexpected signal handling
+[1834997 - Suricata-Main] 2026-12-10 11:06:52 Info: logopenfile: fast output device (regular) initialized: fast.log
+[1834997 - Suricata-Main] 2026-12-10 11:06:52 Info: logopenfile: eve-log output device (regular) initialized: eve.json
+[1834997 - Suricata-Main] 2026-12-10 11:06:52 Info: logopenfile: stats output device (regular) initialized: stats.log
+[1834997 - Suricata-Main] 2026-12-10 11:06:52 Info: detect: 1 rule files processed. 3 rules successfully loaded, 0 rules failed, 0 rules skipped
+[1834997 - Suricata-Main] 2026-12-10 11:06:52 Info: threshold-config: Threshold config parsed: 0 rule(s) found
+[1834997 - Suricata-Main] 2026-12-10 11:06:52 Info: detect: 3 signatures processed. 0 are IP-only rules, 0 are inspecting packet payload, 1 inspect application layer, 0 are decoder event only
+[1834999 - W#01] 2026-12-10 11:06:52 Info: pcap: Starting file run for lr5_v25.pcap
+[1834997 - Suricata-Main] 2026-12-10 11:06:52 Notice: threads: Threads created -> W: 1 FM: 1 FR: 1   Engine started.
+[1834999 - W#01] 2026-12-10 11:06:52 Info: checksum: No packets with invalid checksum, assuming checksum offloading is NOT used
+[1834999 - W#01] 2026-12-10 11:06:53 Info: pcap: pcap file lr5_v25.pcap end of file reached (pcap err code 0)
+[1834997 - Suricata-Main] 2026-12-10 11:06:53 Notice: suricata: Signal Received.  Stopping engine.
+[1834997 - Suricata-Main] 2026-12-10 11:06:53 Info: suricata: time elapsed 0.626s
+[1834999 - W#01] 2026-12-10 11:06:53 Notice: pcap: read 1 file, 57156 packets, 5096785 bytes
+[1834997 - Suricata-Main] 2026-12-10 11:06:53 Info: counters: Alerts: 43

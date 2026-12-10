@@ -1,0 +1,39 @@
+{
+  "scan": [
+    {
+      "source": "10.65.48.149",
+      "target": "10.65.48.19",
+      "first_syn_utc": "2026-11-03T09:02:14.190552+00:00",
+      "last_syn_utc": "2026-11-03T09:02:16.565910+00:00",
+      "last_packet_utc": "2026-11-03T09:02:16.566294+00:00",
+      "syn_count": 1029,
+      "ports_checked": 1029,
+      "open_ports": [
+        22,
+        25,
+        80
+      ],
+      "closed_ports_count": 1026
+    }
+  ],
+  "dos": [
+    {
+      "type": "HTTP flood",
+      "target": "10.65.48.19",
+      "first_request_utc": "2026-11-03T09:05:38.415404+00:00",
+      "last_request_utc": "2026-11-03T09:06:20.783354+00:00",
+      "sources": {
+        "209.7.117.246": 1025,
+        "198.94.58.29": 818,
+        "79.227.202.230": 1132,
+        "181.21.93.207": 815,
+        "64.158.66.17": 776,
+        "19.132.130.141": 678
+      },
+      "request_count": 5244,
+      "duration_seconds": 42.36795,
+      "average_requests_per_second": 123.77,
+      "peak_requests_per_second": 142
+    }
+  ]
+}
